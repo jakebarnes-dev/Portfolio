@@ -16,6 +16,7 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     margin: auto;
+    margin-top: 0;
     margin-bottom: 5vh;
     justify-items: center;
     width: 90%;

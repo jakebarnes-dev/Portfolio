@@ -12,7 +12,7 @@ function App() {
 		<>
 			<Routes>
 				<Route index path="/" element={<HomePage isMobile={isMobile} />} />
-				<Route path="/games" element={<GamesPage />} />
+				<Route path="/games" element={<GamesPage isMobile={isMobile} />} />
 				<Route path="/minigame" element={<MinigamePage />} />
 				{/* <Route path="*" element={<PageNotFound />} /> */}
 			</Routes>

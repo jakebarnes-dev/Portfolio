@@ -1,23 +1,18 @@
-import BlueSkyIcon from '../assets/planets/bluesky.png';
-import GitHubIcon from '../assets/planets/github.png';
-import LinkedInIcon from '../assets/planets/linkedin.png';
-import EmailIcon from '../assets/planets/email.png';
 import './Footer.css'
 
 export function Footer() {
     return (
         <div className="footer">
-            <a href="https://github.com/jakebarnescodes">
-                <img className="social_icon" src={GitHubIcon} alt="GitHub" />
+            <a href="https://github.com/jakebarnes-dev">
+                github.com/jakebarnes-dev
             </a>
-            <a href="https://bsky.app/profile/jakebarnes.dev">
-                <img className="social_icon" src={BlueSkyIcon} alt="BlueSky" />
+            <p>|</p>
+            <a href="https://www.linkedin.com/in/jakebarnesdev/">
+                linkedin.com/in/jakebarnesdev
             </a>
-            <a href="https://www.linkedin.com/in/jakesbarnes/">
-                <img className="social_icon" src={LinkedInIcon} alt="LinkedIn" />
-            </a>
-            <a href="mailto:jakebarnescodes@pm.me">
-                <img className="social_icon" src={EmailIcon} alt="Email" />
+            <p>|</p>
+            <a href="mailto:jake@jakebarnes.dev">
+                jake@jakebarnes.dev
             </a>
         </div>
     );

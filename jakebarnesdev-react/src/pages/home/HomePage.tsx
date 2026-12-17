@@ -9,6 +9,7 @@ import emailImage from '../../assets/planets/email.png';
 import gamesImage from '../../assets/planets/games.png';
 import minigameImage from '../../assets/planets/minigame.png';
 import './HomePage.css'
+import { Footer } from '../../components/Footer';
 
 export function HomePage({ isMobile }: { isMobile: boolean }) {
     const [angle, setAngle] = useState(30);
@@ -25,7 +26,7 @@ export function HomePage({ isMobile }: { isMobile: boolean }) {
             {isMobile ? (
                 <div className="mobile-planet-container">
                     <Planet
-                        name="Play My Games"
+                        name="My Portfolio"
                         isExternal={false}
                         link="/games"
                         imageSrc={gamesImage}
@@ -64,7 +65,7 @@ export function HomePage({ isMobile }: { isMobile: boolean }) {
                 <div className="orbiter-container">
                     <Orbiter currentAngle={angle} angleOffset={0} distance={0.0}>
                         <Planet
-                            name="Play My Games"
+                            name="My Portfolio"
                             isExternal={false}
                             link="/games"
                             imageSrc={gamesImage}
@@ -118,6 +119,7 @@ export function HomePage({ isMobile }: { isMobile: boolean }) {
                     </Orbiter>
                 </div>
             )}
+            {!isMobile ? (<Footer />) : null}
         </>
     );
 }
